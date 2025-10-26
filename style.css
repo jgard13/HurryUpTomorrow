@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.1); 
+    backdrop-filter: blur(10px); 
+    padding: .9rem 1.5rem;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.692) !important; 
+    font-size: 18px;
+    margin: 0 1rem;
+}
+.nav-link:hover {
+    color: white !important;
+    font-size: 18.2px;
+}
+.Home {
+    background-image: url("IgmHome.jpg");
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.TituloWeeknd {
+    font-family: 'Anton';
+    font-size: 110px;
+    margin-top: 110px;
+    color: rgba(231, 206, 206, 0.797);
+    text-align: center;
+}
+
+.AbelTesfaye {
+    height: 100vh;
+    background-position: center;
+    background-color: black;
+    background-size: cover;
+    position: relative;
+}
+
+.AbelTesfaye h2{
+    font-family: 'Anton';
+    font-size: 60px;
+    margin-top: 80px;
+    color: rgba(231, 206, 206, 0.797);
+}
+
+.AbelTesfaye p{
+    font-size: 20px;
+    margin-top: 30px;
+    color: rgba(231, 206, 206, 0.797);
+    text-align: justify;
+}
+
+.Discografia {
+    height: 100vh;
+    background-position: center;
+    background-color: black;
+    background-size: cover;
+    position: relative;
+}
+.Discografia h2{
+    font-family: 'Anton';
+    font-size: 60px;
+    margin-top: 80px;
+    margin-bottom: 50px;
+    color: rgba(231, 206, 206, 0.797);
+    text-align: center;
+}
+.imgCarrusel {
+    width: 500px;
+    height: auto;
+    margin: auto;
+    border-radius: 0 0 10px 10px;
+}
+
+.CaptionImg {
+    color:black
+}
+
+.DatosCuriosos {
+    height: 100vh;
+    background-position: center;
+    background-color: black;
+    background-size: cover;
+    position: relative;
+}
+
+.DatosCuriosos h2{
+    font-family: 'Anton';
+    font-size: 60px;
+    margin-top: 80px;
+    margin-bottom: 50px;
+    color: rgba(231, 206, 206, 0.797);
+    text-align: center;
+}
+
+.Canciones {
+    padding: 6rem 2rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: rgba(255, 255, 255, 0.788);
+    min-height: 100vh;
+}
+
+.Canciones h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.788);
+    margin-bottom: 2rem;
+}
+
+.song-info {
+    margin-top: 2rem;
+    min-height: 400px;
+}
+
+.song-info .card {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.788);
+    border-radius: 15px;
+    padding: 2rem;
+    min-height: 400px;
+}
+
+.song-info h3 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: rgba(255, 255, 255, 0.788);
+}
+
+.song-info p {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.788);
+    margin-bottom: 1.5rem;
+}
+
+.song-info h5 {
+    color: rgba(255, 255, 255, 0.788);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.song-info ul {
+    list-style: none;
+    padding-left: 0;
+    text-align: left;
+}
+
+.song-info ul li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 1.1rem;
+}
+
+.song-image {
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    max-width: 100%;
+    height: auto;
+}
+
+
+.ProximasFechas {
+    height: 100vh;
+    background-position: center;
+    background-image: url("FondoFechas.png");
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+
+.ProximasFechas h2{
+    font-family: 'Anton';
+    font-size: 60px;
+    margin-top: 80px;
+    margin-bottom: 50px;
+    color: rgba(231, 206, 206, 0.797);
+    text-align: center;
+}
+.containerFechas {
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    height: 730px;
+    width: 100%;
+}
+.FechasRow {
+    height: 140px;
+    padding: 15px;
+    color: rgba(231, 206, 206, 0.676);
+    font-family: 'Anton';
+    font-size: 25px;
+}
+
+
+
+
